@@ -26,6 +26,6 @@ myCode.toString();
 */
 
 ```
-It seems there is no defined standard by [ECMAScript](https://www.ecma-international.org/ecma-262/6.0/#sec-number.prototype.tostring) for the output result of a function as string with the ToString method.  
+It seems there is no defined standard by [ECMAScript](https://www.ecma-international.org/ecma-262/6.0/#sec-number.prototype.tostring) for the output result of a function as string with the _**ToString**_ method.  
 
 STILL IN WORK!
