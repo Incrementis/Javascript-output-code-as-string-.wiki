@@ -6,7 +6,7 @@
 [NEXT PROJECT  :arrow_forward: ](#)
 ***
 
-Javascript´s function ToString allows the developer to get the code of a function as a string. Like the following example should show:
+Javascript´s method _**ToString**_ allows the developer to get the code of a function as a string. Like the following example should show:
 
 ```javascript
 
@@ -17,7 +17,7 @@ function myCode()
 
 myCode.toString();
 
-//Output should look like this:
+//Output should look like this without /* and */:
 /*
 "function myCode()
 {
@@ -26,5 +26,6 @@ myCode.toString();
 */
 
 ```
+It seems there is no defined standard by [ECMAScript](https://www.ecma-international.org/ecma-262/6.0/#sec-number.prototype.tostring) for the output result of a function as string with the ToString method.  
 
 STILL IN WORK!
