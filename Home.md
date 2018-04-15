@@ -6,4 +6,25 @@
 [NEXT PROJECT  :arrow_forward: ](#)
 ***
 
+Javascript´s function ToString allows the developer to get the code of a function as a string. Like the following example should show:
+
+```javascript
+
+function myCode()
+{
+	console.log("Hello World!");
+}
+
+myCode.toString();
+
+//Output should look like this:
+/*
+"function myCode()
+{
+	console.log("Hello World!");
+}"
+*/
+
+```
+
 STILL IN WORK!
