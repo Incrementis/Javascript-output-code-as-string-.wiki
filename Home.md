@@ -40,7 +40,7 @@ myCode.bind(null).toString();
 "function () { [native code] }"
 */
 ```
-The _**[native Code]**_ could mean that the method _**bind**_ has been coded in a different languages then javascript, like [C](https://en.wikipedia.org/wiki/C_(programming_language)) or [C++](https://en.wikipedia.org/wiki/C%2B%2B). This refers not only to the _**bind**_ method, it seems.
+The _**[native Code]**_ could mean that the method _**bind**_ has been coded in a different language then javascript, like [C](https://en.wikipedia.org/wiki/C_(programming_language)) or [C++](https://en.wikipedia.org/wiki/C%2B%2B). This refers not only to the _**bind**_ method, it seems.
 
 
 STILL IN WORK!
