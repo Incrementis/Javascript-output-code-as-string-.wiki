@@ -52,9 +52,9 @@ The user interaction part should look like the content as seen below by starting
 
 * 🅱️ utton "_GET CODE_" gets the code from the function _**changableCode**_ with the method _**toString**_ found within the file "**code.js**".
 
-* 🅱️ utton "_SAVE CODE_" saves the code found in the textarea into a .js file. For that it opens a window in which the user should select the file "code.js".
+* 🅱️ utton "_SAVE CODE_" saves the code found in the textarea into a .js file. For that, it opens a window in which the user should select the file "**code.js**".
 
-* 🅱️ utton "_ACTIVATE CODE_" reloads the page so the new code could take effect.
+* 🅱️ utton "_ACTIVATE CODE_" reloads the page, so the new code could take effect.
 
 * Into the textarea the user can rewrite the code of the function _**changableCode**_.
 
