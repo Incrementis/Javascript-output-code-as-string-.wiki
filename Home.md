@@ -50,7 +50,7 @@ The user interaction part should look like the content as seen below by starting
 
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-output-code-as-string-/blob/master/wiki_images/Figure1.png)
 
-* 🅱️ utton "_GET CODE_" gets the code from the function _**changableCode**_ with the methos _**toString**_ found within the file "**code.js**".
+* 🅱️ utton "_GET CODE_" gets the code from the function _**changableCode**_ with the method _**toString**_ found within the file "**code.js**".
 
 * 🅱️ utton "_SAVE CODE_" saves the code found in the textarea into a .js file. For that it opens a window in which the user should select the file "code.js".
 
