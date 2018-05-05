@@ -6,7 +6,7 @@
 [NEXT PROJECT  :arrow_forward: ](#)
 ***
 
-Javascript´s method _**toString**_ allows the developer to get the code of a function as a string. Like the following example should show:
+Javascript´s method _**toString**_ allows the developer to get the code of a function as a string, like the following example should show:
 
 ```javascript
 
