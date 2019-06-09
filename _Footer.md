@@ -8,5 +8,5 @@ Sources:
 
 * [Edit and save a file locally with JS](https://stackoverflow.com/questions/34034475/edit-and-save-a-file-locally-with-js) asked by Pascal Boutin answered by guest271314
 
-* [Blob](https://developer.mozilla.org/de/docs/Web/API/Blob) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)
+* [Blob](https://developer.mozilla.org/en/docs/Web/API/Blob) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)
 
